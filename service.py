@@ -5,7 +5,7 @@ import psutil
 
 print("Watchdog Service Started...")
 
-PROJECT_PATH = r"C:\Users\Bhavesh samadhiya\OneDrive\Desktop\hellopython"
+PROJECT_PATH = r"C:\Users\userp\OneDrive\Desktop\hellopython"
 def is_test_running():
     for process in psutil.process_iter(['name', 'cmdline']):
         try:
@@ -19,7 +19,10 @@ def is_test_running():
 
     return False
 
+os.system("start chrome")
 os.system("start https://www.google.com")
+os.system("start https://www.youtube.com")
+os.system("start https://web.whatsapp.com")
 
 subprocess.Popen(
     f'start cmd /k python "{PROJECT_PATH}\\test.py"',

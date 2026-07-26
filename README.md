@@ -1,1 +1,5 @@
-NAXA-AI-Agent
+<p align="center">
+  <img src="assets/banner.png" alt="NAXA AI Banner" width="100%">
+</p>
+
+# 🤖 NAXA AI
